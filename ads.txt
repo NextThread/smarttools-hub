@@ -1,1 +1,1 @@
-# After AdSense approval, replace this comment with the exact ads.txt record supplied by Google. Do not invent a publisher ID.
+google.com, pub-6544583303893983, DIRECT, f08c47fec0942fa0
